@@ -1,6 +1,6 @@
 return {
 
-["UniversalComeback!"] = {
+["UniversalComeback!!"] = {
         Rewards = {
 				Rerolls = 200,
         },
