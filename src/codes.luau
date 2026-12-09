@@ -1,5 +1,53 @@
 return {
 
+["UniversalComeback!"] = {
+        Rewards = {
+				Rerolls = 200,
+        },
+		LevelRequirement = 0,
+        Expiration = os.time({
+            year = 2026,
+            month = 12,
+            day = 15,
+            min = 0,
+            hour = 10,
+            sec = 0,
+        })
+    }, 
+
+["THANKYOUFORWAITING"] = {
+        Rewards = {
+				Rerolls = 25,
+				StatRerolls = 50,
+				Locks = 50,
+        },
+		LevelRequirement = 0,
+        Expiration = os.time({
+            year = 2026,
+            month = 12,
+            day = 15,
+            min = 0,
+            hour = 10,
+            sec = 0,
+        })
+    }, 
+
+["UPDATESOON"] = {
+        Rewards = {
+				Rerolls = 25,
+				Gems = 20_000,
+        },
+		LevelRequirement = 0,
+        Expiration = os.time({
+            year = 2026,
+            month = 12,
+            day = 15,
+            min = 0,
+            hour = 10,
+            sec = 0,
+        })
+    }, 
+
 ["Football11!"] = {
         Rewards = {
 				Rerolls = 100,
