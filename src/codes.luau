@@ -1,4 +1,20 @@
 return {
+["FirstAnniversary!"] = {
+        Rewards = {
+			Rerolls = 250,
+			UniversalGemsSeason1 = 100_000,
+			UniversalGemsSeason1P2 = 100_000,
+        },
+		LevelRequirement = 0,
+        Expiration = os.time({
+            year = 2026,
+            month = 12,
+            day = 21,
+            min = 0,
+            hour = 10,
+            sec = 0,
+        })
+    }, 
 ["NewLooks!"] = {
         Rewards = {
 			Rerolls = 100,
