@@ -39,7 +39,7 @@ return {
         Expiration = os.time({
             year = 2026,
             month = 12,
-            day = 18,
+            day = 20,
             min = 0,
             hour = 10,
             sec = 0,
@@ -55,7 +55,7 @@ return {
         Expiration = os.time({
             year = 2026,
             month = 12,
-            day = 18,
+            day = 20,
             min = 0,
             hour = 10,
             sec = 0,
