@@ -1,4 +1,18 @@
 return {
+["FinalDayBeforeMaintenance!"] = {
+        Rewards = {
+			Rerolls = 100,
+        },
+		LevelRequirement = 0,
+        Expiration = os.time({
+            year = 2026,
+            month = 12,
+            day = 20,
+            min = 0,
+            hour = 10,
+            sec = 0,
+        })
+    }, 
 ["FirstAnniversary!"] = {
         Rewards = {
 			Rerolls = 250,
