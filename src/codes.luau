@@ -4,7 +4,7 @@ return {
 			Rerolls = 100,
 			SummerweenCurrency = 5000,
         },
-		LevelRequirement = 25,
+		LevelRequirement = 20,
         Expiration = os.time({
             year = 2026,
             month = 12,
@@ -20,7 +20,7 @@ return {
 		Astralith = 1000,
 		SummerweenCurrency = 2500,
 	},
-	LevelRequirement = 15,
+	LevelRequirement = 10,
 	Expiration = os.time({
 		year = 2026,
 		month = 12,
@@ -36,7 +36,7 @@ return {
 		Astralith = 2500,
 		SummerweenCurrency = 2500,
 	},
-	LevelRequirement = 25,
+	LevelRequirement = 20,
 	Expiration = os.time({
 		year = 2026,
 		month = 12,
@@ -52,7 +52,7 @@ return {
 		Locks = 25,
 		RelicRerolls = 50,
 	},
-	LevelRequirement = 15,
+	LevelRequirement = 10,
 	Expiration = os.time({
 		year = 2026,
 		month = 12,
