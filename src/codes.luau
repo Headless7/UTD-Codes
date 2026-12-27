@@ -1,4 +1,68 @@
 return {
+["SummerweenIsHere!"] = {
+        Rewards = {
+			Rerolls = 100,
+			SummerweenCurrency = 5000,
+        },
+		LevelRequirement = 25,
+        Expiration = os.time({
+            year = 2026,
+            month = 12,
+            day = 20,
+            min = 0,
+            hour = 10,
+            sec = 0,
+        })
+    }, 
+["UTDXComeback!"] = {
+	Rewards = {
+		Rerolls = 50,
+		Astralith = 1000,
+		SummerweenCurrency = 2500,
+	},
+	LevelRequirement = 15,
+	Expiration = os.time({
+		year = 2026,
+		month = 12,
+		day = 20,
+		min = 0,
+		hour = 10,
+		sec = 0,
+	})
+}, 
+["Update4.5!"] = {
+	Rewards = {
+		Rerolls = 50,
+		Astralith = 2500,
+		SummerweenCurrency = 2500,
+	},
+	LevelRequirement = 25,
+	Expiration = os.time({
+		year = 2026,
+		month = 12,
+		day = 20,
+		min = 0,
+		hour = 10,
+		sec = 0,
+	})
+}, 
+["Universal4.5"] = {
+	Rewards = {
+		Rerolls = 50,
+		Locks = 25,
+		RelicRerolls = 50,
+	},
+	LevelRequirement = 15,
+	Expiration = os.time({
+		year = 2026,
+		month = 12,
+		day = 20,
+		min = 0,
+		hour = 10,
+		sec = 0,
+	})
+}, 
+
 ["Prepare4TheNewUTD!"] = {
         Rewards = {
 			Rerolls = 150,
