@@ -1,5 +1,5 @@
 return {
-["SummerweenIsHere!"] = {
+["FallUpdIsHere!"] = {
         Rewards = {
 			Rerolls = 100,
 			SummerweenCurrency = 5000,
@@ -51,6 +51,20 @@ return {
 		Rerolls = 50,
 		Locks = 25,
 		RelicRerolls = 50,
+	},
+	LevelRequirement = 10,
+	Expiration = os.time({
+		year = 2027,
+		month = 1,
+		day = 7,
+		min = 0,
+		hour = 10,
+		sec = 0,
+	})
+}, 
+["ApologiesForTheExtendedWait!"] = {
+	Rewards = {
+		Rerolls = 100,
 	},
 	LevelRequirement = 10,
 	Expiration = os.time({
