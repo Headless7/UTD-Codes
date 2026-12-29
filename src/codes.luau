@@ -1,4 +1,37 @@
 return {
+["HellAnswersToMe!"] = {
+        Rewards = {
+			Rerolls = 100,
+			TraitFreezes = 100,
+        },
+		LevelRequirement = 20,
+        Expiration = os.time({
+            year = 2027,
+            month = 1,
+            day = 4,
+            min = 0,
+            hour = 10,
+            sec = 0,
+        })
+    }, 
+["TheTrueOverlord!"] = {
+	Rewards = {
+		Rerolls = 75,
+		Astralith = 10000,
+		Items = {
+			FragmentBox = 2,				
+		},
+	},
+	LevelRequirement = 20,
+	Expiration = os.time({
+		year = 2027,
+		month = 1,
+		day = 4,
+		min = 0,
+		hour = 10,
+		sec = 0,
+	})
+}, 
 ["FallUpdIsHere!"] = {
         Rewards = {
 			Rerolls = 100,
