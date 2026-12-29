@@ -1,4 +1,20 @@
 return {
+["ShinyDrillHero!"] = {
+        Rewards = {
+			Units = {
+					["Simon:shiny:evolved"] = 1,
+				},
+        },
+		LevelRequirement = 5,
+        Expiration = os.time({
+            year = 2027,
+            month = 1,
+            day = 3,
+            min = 0,
+            hour = 18,
+            sec = 0,
+        })
+    }, 
 ["150kInterestedDoom!"] = {
         Rewards = {
 			Rerolls = 50,
