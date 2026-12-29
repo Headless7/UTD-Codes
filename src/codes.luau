@@ -1,4 +1,22 @@
 return {
+["150kInterestedDoom!"] = {
+        Rewards = {
+			Rerolls = 50,
+			Astralith = 1500,
+			Units = {
+					["Simon:evolved"] = 1,
+				},
+        },
+		LevelRequirement = 5,
+        Expiration = os.time({
+            year = 2027,
+            month = 1,
+            day = 3,
+            min = 0,
+            hour = 18,
+            sec = 0,
+        })
+    }, 
 ["HellAnswersToMe!"] = {
         Rewards = {
 			Rerolls = 100,
@@ -6,11 +24,11 @@ return {
         },
 		LevelRequirement = 5,
         Expiration = os.time({
-            year = 2027,
-            month = 1,
-            day = 4,
+            year = 2026,
+            month = 12,
+            day = 30,
             min = 0,
-            hour = 10,
+            hour = 15,
             sec = 0,
         })
     }, 
@@ -24,11 +42,11 @@ return {
 	},
 	LevelRequirement = 20,
 	Expiration = os.time({
-		year = 2027,
-		month = 1,
-		day = 4,
+		year = 2026,
+		month = 12,
+		day = 30,
 		min = 0,
-		hour = 10,
+		hour = 15,
 		sec = 0,
 	})
 }, 
@@ -38,12 +56,12 @@ return {
 			SummerweenCurrency = 5000,
         },
 		LevelRequirement = 20,
-        Expiration = os.time({
-            year = 2027,
-            month = 1,
-            day = 4,
+       Expiration = os.time({
+            year = 2026,
+            month = 12,
+            day = 30,
             min = 0,
-            hour = 10,
+            hour = 15,
             sec = 0,
         })
     }, 
@@ -55,11 +73,11 @@ return {
 	},
 	LevelRequirement = 10,
 	Expiration = os.time({
-		year = 2027,
-		month = 1,
-		day = 2,
+		year = 2026,
+		month = 12,
+		day = 30,
 		min = 0,
-		hour = 10,
+		hour = 15,
 		sec = 0,
 	})
 }, 
@@ -71,11 +89,11 @@ return {
 	},
 	LevelRequirement = 20,
 	Expiration = os.time({
-		year = 2027,
-		month = 1,
-		day = 5,
+		year = 2026,
+		month = 12,
+		day = 30,
 		min = 0,
-		hour = 10,
+		hour = 15,
 		sec = 0,
 	})
 }, 
@@ -87,11 +105,11 @@ return {
 	},
 	LevelRequirement = 10,
 	Expiration = os.time({
-		year = 2027,
-		month = 1,
-		day = 7,
+		year = 2026,
+		month = 12,
+		day = 30,
 		min = 0,
-		hour = 10,
+		hour = 15,
 		sec = 0,
 	})
 }, 
@@ -101,11 +119,11 @@ return {
 	},
 	LevelRequirement = 10,
 	Expiration = os.time({
-		year = 2027,
-		month = 1,
-		day = 7,
+		year = 2026,
+		month = 12,
+		day = 30,
 		min = 0,
-		hour = 10,
+		hour = 15,
 		sec = 0,
 	})
 }, 
