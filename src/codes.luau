@@ -4,7 +4,7 @@ return {
 			Rerolls = 100,
 			TraitFreezes = 100,
         },
-		LevelRequirement = 20,
+		LevelRequirement = 5,
         Expiration = os.time({
             year = 2027,
             month = 1,
