@@ -2,9 +2,9 @@ return {
 ["HappyNewYearsUTD!"] = {
 	Rewards = {
 		Rerolls = 50,
-		RelicRerolls = 150,
+		RelicRerolls = 50,
 		Items = {
-			FragmentBox = 3,
+			FragmentBox = 1,
 			NewYearsCapsule = 25,
 		},
 	},
