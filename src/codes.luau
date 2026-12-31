@@ -1,4 +1,23 @@
 return {
+["HappyNewYearsUTD!"] = {
+	Rewards = {
+		Rerolls = 50,
+		RelicRerolls = 150,
+		Items = {
+			FragmentBox = 3,
+			NewYearsCapsule = 25,
+		},
+	},
+	LevelRequirement = 20,
+	Expiration = os.time({
+		year = 2027,
+		month = 1,
+		day = 6,
+		min = 0,
+		hour = 15,
+		sec = 0,
+	})
+}, 
 ["ShinyDrillHero!"] = {
         Rewards = {
 			Units = {
