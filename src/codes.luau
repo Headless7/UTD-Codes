@@ -1,4 +1,23 @@
 return {
+["240kInterestedAinz!"] = {
+	Rewards = {
+		Rerolls = 75,
+		Astralith = 1500,
+		RelicRerolls = 50,
+		Items = {
+			NewYearsCapsule = 25,
+		},
+	},
+	LevelRequirement = 15,
+	Expiration = os.time({
+		year = 2027,
+		month = 1,
+		day = 6,
+		min = 0,
+		hour = 15,
+		sec = 0,
+	})
+}, 
 ["HappyNewYearsUTD!"] = {
 	Rewards = {
 		Rerolls = 50,
